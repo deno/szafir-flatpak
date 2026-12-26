@@ -1,4 +1,12 @@
 releases:
+  - version: 0.5.11
+    date: 2026-12-26
+    description:
+      en: >-
+        Updated the standalone Szafir desktop app to 2.0.0 build 714.
+      pl: >-
+        Zaktualizowano aplikację Szafir do wersji 2.0.0 build 714.
+
   - version: 0.5.10
     date: 2026-11-19
     description:

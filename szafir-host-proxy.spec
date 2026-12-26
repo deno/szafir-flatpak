@@ -1,5 +1,5 @@
 Name:           szafir-host-proxy
-Version:        0.5.10
+Version:        0.5.11
 Release:        1%{?dist}
 Summary:        Browser bridge for Szafir website signing
 
@@ -76,6 +76,9 @@ install -D -p -m 0644 proxy_icon.svg \
 %{_datadir}/locale/
 
 %changelog
+* Sat Dec 26 2026 deno <deno@users.noreply.github.com> - 0.5.11-1
+- Updated the standalone Szafir desktop app to 2.0.0 build 714.
+
 * Thu Nov 19 2026 deno <deno@users.noreply.github.com> - 0.5.10-1
 - Updated the standalone Szafir desktop app to 2.0.0 build 711.
 
